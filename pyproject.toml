@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aventis-ai"
+version = "1.0.0"
+description = "Enterprise-Grade Autonomous Research Intelligence"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ismail Sajid", email = "ismail@example.com" }
+]
+keywords = ["ai", "agent", "research", "langgraph", "llm"]
+dependencies = [
+    "langchain",
+    "langchain-community",
+    "langgraph",
+    "langchain-openai",
+    "langchain-anthropic",
+    "streamlit",
+    "duckduckgo-search",
+    "wikipedia",
+    "beautifulsoup4",
+    "python-dotenv",
+    "tiktoken",
+    "pandas",
+    "requests"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/Ismail-2001/Aventis-AI"
+"Bug Tracker" = "https://github.com/Ismail-2001/Aventis-AI/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aventis*"]
